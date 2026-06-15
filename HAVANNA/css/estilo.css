@@ -1,0 +1,311 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+/* header */
+header{
+    background-color: #fad932;
+    display: flex;
+    flex-direction: column;
+}
+header h1,nav{
+    flex: 50%;
+    text-align:center;
+}
+header h1 img{
+    margin-top:2%;
+    width: 20%;
+}
+nav ul li{
+    display: inline-block;
+    margin-left:3%;     
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+nav ul li a{ 
+    padding:8px;
+    text-decoration: none;  
+    font-family: "Epunda Slab", serif;
+    font-size:23px;
+    font-weight:400;    
+    color:brown;
+}
+nav ul li a:hover{
+    background-color:#c1a207;
+    color: white;
+}
+.banner img{
+    width: 100%;
+    height: 20%;
+}
+/* footer */
+.contacto{
+    margin-right: 15px;
+}
+/* colores para usar
+#FAD932  amarillo
+#8B1E1E  marron
+
+*/
+h2{
+    margin-top: 4%;
+    margin-bottom: 2%;
+    text-align: center;
+    font-family: "Epunda Slab", serif;
+    color: #8B1E1E; 
+    letter-spacing: 1.5px;
+}
+.partesII{
+    margin-top:3%;
+    display: flex;
+    flex-direction: row;
+}
+.partesII article{
+    flex:50%
+}
+.cuadro{
+    background-color:#f8e89a ;
+    width: 80%;
+    margin: auto;
+    padding-top: 3%;
+    padding-bottom: 2%;
+}
+article figure img{
+    margin-left: 15%;
+    width: 70%;
+}
+.cita{
+   margin: auto;
+   padding-left: 5%;
+   text-align: justify;
+}
+cite{
+    font-weight: 100;
+    font-family:"Epunda Slab", serif;
+    font-size: 34px;
+    letter-spacing: 1.4px;
+    color: #8B1E1E;
+}
+.columnasIII{
+    display: flex;
+    flex-direction: row;
+}
+.columnasIII article{
+    margin-top: 15px;
+    flex-direction: 33.33%;
+    width: 100%; 
+}
+.columnasIII article figure img:hover{
+opacity: 0.7;
+}
+.texto{
+    text-align: center;
+    margin: 2%;
+    padding-left: 5%;
+    padding-right: 4%;
+    color: #8B1E1E;
+    font-family:'Poppins',sans-serif;
+    font-size: 18px;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(100%);     
+}
+
+h3{
+    margin-top: 4%;
+    margin-bottom: 2%;
+    text-align: center;
+    font-family: "Epunda Slab", serif;
+    color: #8B1E1E; 
+    letter-spacing: 1.5px; 
+}
+.comparacion{
+    border-radius:20px;
+    margin-left: 8%;
+    width: 88%;
+    height: 70%;
+    background-color: #f8e89a;
+}
+.comparacion p{
+    padding: 10px;
+    font-weight: 350;
+    font-family:'Poppins',sans-serif;
+    text-align:center;
+    margin: auto;
+    color:#8B1E1E;
+    font-size: 18px;
+}
+.telefono p{
+    text-align: center;
+    font-family:'Poppins',sans-serif;
+    font-size: large;
+}
+ .galeria {
+  display: flex;               
+  justify-content: center;  
+  gap: 20px;              
+  flex-wrap: wrap;      
+  margin-top: 20px;
+}
+
+.ftproducto .card {
+  height: 100%;                
+  display: flex;
+  flex-direction: column;      
+  justify-content: space-between; 
+}
+.ftproducto .card-img-top:hover {
+    transform: scale(0.9); 
+}
+.card-title{
+    color:#f6cd00 ;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    font-weight:bold;
+}
+.card-text{
+    color:#8B1E1E;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.explicacion{
+    text-align: center;
+    font-style: italic;
+    font-family:'Poppins',sans-serif;
+    font-size: larger;
+}
+.tituloh2{
+    font-size: xx-large;
+    margin-bottom: 2%;
+    text-align: center;
+    font-family: "Epunda Slab", serif;
+    color: #8B1E1E; 
+    letter-spacing: 1.5px;
+}
+.fondo-formulario {
+    margin: auto;
+    width: 80%;
+    padding-top: 15px;
+    text-align: center;
+    background-color: #f4f0dd;
+}
+
+.img-formulario img {
+    margin-right:30%;
+    max-width: 400px;
+}
+
+form {
+  margin: 0 5%;
+  width: 100%;
+}
+
+.partesII {
+  display: flex;             
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+.form_titulo {
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+    display: block;
+    color: #8B1E1E;
+    font-family:"Epunda Slab", serif;
+    font-size:20px;
+    font-weight: 500;
+}
+
+label {
+    color: #8B1E1E;
+    font-size: 18px;
+}
+
+input[type="checkbox"] {
+  transform: scale(1.5); 
+  margin-right: 15px;
+  accent-color: #ff6600;  
+}
+
+input[type="email"],input[type="text"],input[type="number"] {
+    width: 80%;
+    background-color: transparent;
+    border: 2px solid rgb(173, 101, 101);   
+    border-radius: 5px;  
+}
+
+legend {
+   color: #8B1E1E;
+   font-family:"Epunda Slab", serif;   
+}
+
+.elegir div {
+  display: flex;
+  align-items: center; 
+  margin-bottom: 8px;  
+}
+.separacion {
+  width: 70%;      
+  height: 3px;     
+  background-color: #8B1E1E; 
+  border: none;     
+  margin: 15px auto; 
+}
+/* formulario parte 2 */
+.titulo3{
+    font-size:30px;
+    margin-top: -35px;
+    text-align: center;
+    font-family: "Epunda Slab", serif;
+    color: #8B1E1E; 
+    letter-spacing: 1.5px; 
+}
+.envios {
+  width: 75%;             
+  margin: 30px auto;     
+  text-align: left;       
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.envios div {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;  
+}
+
+.envios label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #8B1E1E;
+}
+.envios input,
+.envios textarea {
+  width: 100%;         
+  max-width: 400px;   
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  font-size: 16px;
+}
+.envios input[type="text"],select,.envios textarea,.envios input[type="file"] {
+    width: 80%;
+    background-color: transparent;
+    border: 2px solid rgb(173, 101, 101);   
+    border-radius: 5px; 
+}
+.btn-enviar{
+    background-color: #8B1E1E;
+    color: white;
+    font-family: "Epunda Slab", serif; 
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+.btn-enviar:hover{
+    background-color: #d6b200;
+}
